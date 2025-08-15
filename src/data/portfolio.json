@@ -1,0 +1,105 @@
+{
+  "personal": {
+    "name": "IYYAPPAN R",
+    "title": "Full-Stack Developer",
+    "subtitle": "Passionate B.Tech IT Student",
+    "email": "iyyappanr281105@gmail.com",
+    "phone": "+91 90438 98589",
+    "linkedin": "https://www.linkedin.com/in/iyyappan-r-3b1390321/",
+    "github": "https://github.com/iyyappanr",
+    "location": "Tamil Nadu, India",
+    "bio": "I'm a self-driven B.Tech Information Technology student (3rd Year) at Kongu Engineering College, with strong fundamentals in data structures, algorithms, and full-stack web development (MERN). I love building real-world projects and solving problems with code.",
+    "college": "Kongu Engineering College (2023–2027)",
+    "cgpa": "8.56/10",
+    "interests": ["Web development", "UI/UX", "automation", "cloud computing"],
+    "funFact": "I love optimizing user experiences and have a knack for creative problem-solving!"
+  },
+  "skills": [
+    { "name": "JavaScript", "level": 90, "category": "Frontend" },
+    { "name": "React.js", "level": 85, "category": "Frontend" },
+    { "name": "Node.js", "level": 80, "category": "Backend" },
+    { "name": "MongoDB", "level": 75, "category": "Database" },
+    { "name": "Express.js", "level": 80, "category": "Backend" },
+    { "name": "HTML/CSS", "level": 95, "category": "Frontend" },
+    { "name": "Tailwind CSS", "level": 85, "category": "Frontend" },
+    { "name": "Python", "level": 70, "category": "Programming" },
+    { "name": "Git/GitHub", "level": 85, "category": "Tools" },
+    { "name": "Figma", "level": 75, "category": "Design" }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Bill Splitter & Expense Sharing App",
+      "period": "June 2025 - July 2025",
+      "tech": ["React", "Node.js", "MongoDB", "Express"],
+      "category": "Web App",
+      "role": "UI/UX Designer & Developer",
+      "description": [
+        "Developed a responsive web app to split group expenses dynamically.",
+        "Enabled group-based tracking, user authentication, and persistent MongoDB storage.",
+        "Focused on clean UI and optimal frontend performance."
+      ],
+      "features": [
+        "Real-time expense tracking",
+        "Group management",
+        "User authentication",
+        "Responsive design"
+      ],
+      "image": "/images/bill-splitter.jpg",
+      "github": "https://github.com/iyyappanr/bill-splitter",
+      "demo": "https://bill-splitter-demo.netlify.app",
+      "status": "Completed"
+    },
+    {
+      "id": 2,
+      "title": "College Bus Management System",
+      "period": "March 2025 - April 2025",
+      "tech": ["React", "Node.js", "MongoDB", "Express", "Socket.io"],
+      "category": "Management System",
+      "role": "MERN Stack Developer",
+      "description": [
+        "Built a full-stack platform to automate bus route allocation and track students.",
+        "Implemented role-based access, real-time location tracking, and secure authentication.",
+        "Reduced manual effort and improved transport management efficiency."
+      ],
+      "features": [
+        "Real-time tracking",
+        "Role-based access",
+        "Route optimization",
+        "Student management"
+      ],
+      "image": "/images/bus-management.jpg",
+      "github": "https://github.com/iyyappanr/bus-management",
+      "demo": "https://bus-management-demo.netlify.app",
+      "status": "Completed"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Best Project Award",
+      "organization": "Kongu Engineering College",
+      "year": "2025",
+      "description": "Awarded for innovative Bus Management System project"
+    },
+    {
+      "title": "Hackathon Winner",
+      "organization": "TechFest 2024",
+      "year": "2024",
+      "description": "First place in web development category"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Full Stack Web Development",
+      "issuer": "FreeCodeCamp",
+      "year": "2024",
+      "credentialId": "fcc-cert-123"
+    },
+    {
+      "name": "React Developer Certification",
+      "issuer": "Meta",
+      "year": "2024",
+      "credentialId": "meta-react-456"
+    }
+  ]
+}
